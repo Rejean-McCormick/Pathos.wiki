@@ -1,5 +1,9 @@
 # Validation and roadmap
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The neutral workspace and native qualifier verify the envelope/official example, not Pathos canonical admission. Strict v11 remains disabled; only the native Authoring Kit may register canonical artifacts. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## What the existing evidence supports
 
 | Check | Recorded result | What it does not establish |

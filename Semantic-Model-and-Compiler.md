@@ -1,5 +1,9 @@
 # Semantic model and compiler
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** ORPHA, MONDO, HPO and ICD references remain source candidates; v11’s external crosswalk is Wikidata-only. The English-first target and numerical KQ/KP alignment remain conditional on Framework/Kit adoption, with full namespace-scoped keys. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Native design
 
 Pathos targets the Kristal Framework v11 language-neutral model. Its current design proposes ARK-01 Semantic Reference with ARK-17 Taxonomy / Natural Classification as a complementary orientation. These are design choices, not final normative contracts.

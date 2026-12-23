@@ -1,5 +1,9 @@
 # Source intake and provenance
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The private intake verifies source bytes and retains source locators and provenance. Source keys, classification branches and relations are not counts of diseases or admitted concepts. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Pathos keeps source-specific identifiers and relations rather than flattening medical vocabularies into a single list of diseases.
 
 ## Input families
@@ -11,7 +15,7 @@ Pathos keeps source-specific identifiers and relations rather than flattening me
 | HPO and HPO annotations | Phenotype terms, source annotations, frequency and evidence context. |
 | Orphanet / Orphadata | Rare disease records, classifications, crosswalks and contextual phenotype evidence. |
 | Wikidata | External claim evidence for the intended identity alignment; matching claims do not by themselves admit identities. |
-| MediKristal terminology index | Existing, read-only reference input for selected legacy classification records; not a patient database. |
+| Verified terminology SQLite index | Existing, read-only reference input for selected legacy classification records; not a patient database. |
 
 The full WHO Foundation and additional reviewed crosswalks are planned extensions. Medication sources are outside the current disease-focused intake.
 

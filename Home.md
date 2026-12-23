@@ -1,5 +1,11 @@
 # Pathos
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The December compiler documentation clarifies private intake, source alignment and draft.4 authoring boundaries.
+>
+> **Version/scope: ** Reference knowledge and noncanonical deterministic compiler candidate. See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 **Source-linked medical knowledge, with explicit semantic and evidence boundaries.**
 
 Pathos is the medical knowledge reference in the Klinik–Kristal ecosystem. It is designed to organize human diseases, disorders, syndromes, phenotypes and related evidence while preserving the authority, version and provenance of each source. Klinik consumes Pathos as a read-only reference; patient-specific work belongs to Klinik, not Pathos.
